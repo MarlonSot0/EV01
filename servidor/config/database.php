@@ -3,7 +3,7 @@ class Database {
     private $host = "localhost";
     private $db_name = "agenda";  // Asegúrate de que el nombre es correcto
     private $username = "root";
-    private $password = "henry";  // Verifica si la contraseña es correcta
+    private $password = "marlon-soto09";  // Verifica si la contraseña es correcta
     public $conn;
 
     public function getConnection() {
